@@ -1,0 +1,9 @@
+name: Drupal AVIF Image effect
+type: module
+description: 'Convert Image to AVIF with WebP fallback else original.'
+package: Custom
+version: VERSION
+configure: filter.admin_overview
+core_version_requirement: ^11
+dependencies:
+  - drupal:user
